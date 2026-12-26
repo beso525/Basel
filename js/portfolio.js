@@ -80,8 +80,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function statusLabel(status) {
-    if (status === "in-progress") return "In progress";
-    return "Shipped"
+    if (status === "in-progress") return "In progress"
+    else if (status === "complete") return "Completed"
+    return "Deployed"
   }
 
   function renderCards(projects) {
