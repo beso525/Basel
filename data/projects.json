@@ -69,8 +69,8 @@
     "challenges": [
       "Configuring external webhooks and securely managing playground testing for checkout simulations."
     ],
-    "github": "https://github.com/beso525/Basels-Bakery",
-    "live": "https://whiskbasel.netlify.app/auth/register"
+    "github": "https://github.com/beso525/Whisk-Bakery",
+    "live": "https://whiskbasel.vercel.app/shop/home"
   },
   {
     "id": "weather-app",
@@ -100,13 +100,13 @@
       "Managing asynchronous weather data payloads and handling UI loading or error states smoothly during API latency drops."
     ],
     "github": "https://github.com/beso525/HorizonAngular",
-    "live": "https://horizon-weatherapp.netlify.app/"
+    "live": "https://horizons-weather.vercel.app/"
   },
   {
     "id": "lms-cli",
     "title": "Library Management System",
     "year": "2024",
-    "status": "shipped",
+    "status": "complete",
     "pic": "images/proj-images/LMS.png",
     "overview": "A terminal based library management system built with Java.",
     "description": "A pure Java backend app emphasizing OOP principles, encapsulation, and Java Collections to handle CRUD database logic.",
